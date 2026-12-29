@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Periodic Lab</title>
+  <desc id="desc">Marca inspirada em uma célula da tabela periódica.</desc>
+  <rect width="64" height="64" rx="17" fill="#11111d"/>
+  <rect x="10" y="7" width="44" height="50" rx="9" fill="#211b38" stroke="#9276e8" stroke-width="2"/>
+  <path d="M18 10h28" stroke="#70e1c1" stroke-width="2" stroke-linecap="round"/>
+  <text x="18" y="24" fill="#70e1c1" font-family="Arial,sans-serif" font-size="9" font-weight="700">15</text>
+  <text x="17" y="48" fill="#f5f3ff" font-family="Arial,sans-serif" font-size="30" font-weight="700">P</text>
+  <circle cx="45" cy="45" r="3" fill="#b69bff"/>
+</svg>
