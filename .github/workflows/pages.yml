@@ -30,7 +30,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          gzip -dc src/index.html.gz > _site/index.html
+          cp index.html _site/index.html
           cp favicon.svg _site/favicon.svg
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
